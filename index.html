@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xorazm shevasi elektron lugʻati</title>
+<title>Xorazm shevasi elektron lugʻati — Morfologik tahlil bazasi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
   --navy: #0f2544;
   --navy-deep: #09172c;
   --teal: #0d7a83;
-  --teal-hover: #096169;
+  --teal-dark: #095d64;
   --teal-soft: #e6f4f4;
   --gold: #c9963b;
-  --gold-light: #f6ebd5;
-  --bg: #f4f7f8;
+  --gold-soft: #fbf4e6;
+  --bg: #f5f5f2;
   --surface: #ffffff;
-  --ink: #132238;
-  --muted: #5a6b82;
-  --border: #dce5ea;
+  --ink: #162235;
+  --muted: #5f6f85;
+  --border: #dfe4ea;
   --shadow-sm: 0 2px 8px rgba(15, 37, 68, 0.05);
-  --shadow-md: 0 12px 32px rgba(15, 37, 68, 0.10);
-  --shadow-lg: 0 24px 48px rgba(9, 23, 44, 0.18);
+  --shadow-md: 0 10px 28px rgba(15, 37, 68, 0.09);
+  --shadow-lg: 0 24px 56px rgba(9, 23, 44, 0.22);
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c9963b' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z'/%3E%3Crect x='15' y='15' width='30' height='30'/%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3C/g%3E%3C/svg%3E");
@@ -35,16 +35,16 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 16px/1.6 var(--sans);
+  font: 15.5px/1.6 var(--sans);
   -webkit-font-smoothing: antialiased;
 }
 
-/* Header & Xiva naqshli fon */
+/* Header */
 .hero {
   background: linear-gradient(145deg, var(--navy-deep) 0%, var(--navy) 55%, #133b5c 100%);
   position: relative;
   color: #fff;
-  padding: 48px 20px 135px;
+  padding: 42px 20px 128px;
   text-align: center;
   overflow: hidden;
 }
@@ -68,75 +68,74 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 14px;
+  padding: 5px 14px;
   border-radius: 999px;
   background: rgba(201, 150, 59, 0.16);
   border: 1px solid rgba(201, 150, 59, 0.45);
   color: #f4d596;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .hero h1 {
-  font: 700 clamp(2.1rem, 5vw, 3.3rem)/1.12 var(--serif);
-  margin: 0 0 12px;
-  letter-spacing: 0.01em;
+  font: 700 clamp(2rem, 5vw, 3.15rem)/1.12 var(--serif);
+  margin: 0 0 10px;
   color: #ffffff;
 }
 
 .hero p {
   margin: 0 auto;
-  max-width: 540px;
+  max-width: 560px;
   color: #cbd8ea;
-  font-size: 1.02rem;
+  font-size: 0.98rem;
 }
 
 .gold-divider {
-  height: 5px;
+  height: 4px;
   background: linear-gradient(90deg, var(--navy), var(--gold), var(--teal), var(--gold), var(--navy));
 }
 
-/* Asosiy konteyner */
+/* Main Container */
 main {
-  max-width: 920px;
-  margin: -95px auto 0;
-  padding: 0 16px 60px;
+  max-width: 960px;
+  margin: -90px auto 0;
+  padding: 0 16px 64px;
   position: relative;
   z-index: 2;
 }
 
-/* Qidiruv paneli */
+/* Search Panel */
 .search-panel {
   background: var(--surface);
   border-radius: 24px;
-  padding: 28px 28px 24px;
-  box-shadow: var(--shadow-lg);
-  border: 1px solid rgba(201, 150, 59, 0.28);
+  padding: 26px 26px 22px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(201, 150, 59, 0.25);
 }
 
-.controls-top {
+.top-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .dir-switch {
   display: inline-flex;
-  background: var(--bg);
+  background: #f1f4f7;
   padding: 4px;
   border-radius: 12px;
   border: 1px solid var(--border);
 }
 
 .dir-switch button {
-  font: 600 0.92rem var(--sans);
-  padding: 9px 18px;
+  font: 600 0.88rem var(--sans);
+  padding: 8px 16px;
   border: none;
   background: transparent;
   color: var(--muted);
@@ -146,48 +145,28 @@ main {
 }
 
 .dir-switch button[aria-pressed="true"] {
-  background: var(--teal);
+  background: var(--navy);
   color: #fff;
-  box-shadow: 0 3px 10px rgba(13, 122, 131, 0.28);
+  box-shadow: 0 3px 10px rgba(15, 37, 68, 0.22);
 }
 
-.filter-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.88rem;
-  color: var(--muted);
-  cursor: pointer;
-  user-select: none;
-  background: var(--bg);
-  padding: 8px 14px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
+.db-badge {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--teal);
+  background: var(--teal-soft);
+  padding: 6px 12px;
+  border-radius: 999px;
 }
 
-.filter-toggle input {
-  accent-color: var(--teal);
-  width: 16px;
-  height: 16px;
-  cursor: pointer;
-}
-
-/* Qidiruv qatori */
-.search-box {
-  position: relative;
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
+/* Search Input */
 .input-wrap {
   position: relative;
-  flex: 1 1 300px;
 }
 
 .input-wrap svg {
   position: absolute;
-  left: 16px;
+  left: 18px;
   top: 50%;
   transform: translateY(-50%);
   width: 20px;
@@ -198,13 +177,13 @@ main {
 
 input[type="search"] {
   width: 100%;
-  font: 500 1.08rem var(--sans);
-  padding: 15px 44px 15px 46px;
+  font: 500 1.05rem var(--sans);
+  padding: 15px 46px 15px 48px;
   border: 2px solid var(--border);
-  border-radius: 14px;
-  background: #fbfcfd;
+  border-radius: 999px;
+  background: #fafbfc;
   color: var(--ink);
-  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  transition: all 0.2s ease;
 }
 
 input[type="search"]:focus {
@@ -216,7 +195,7 @@ input[type="search"]:focus {
 
 .clear-btn {
   position: absolute;
-  right: 12px;
+  right: 14px;
   top: 50%;
   transform: translateY(-50%);
   border: none;
@@ -226,7 +205,6 @@ input[type="search"]:focus {
   height: 26px;
   border-radius: 50%;
   font-size: 16px;
-  line-height: 1;
   cursor: pointer;
   display: none;
   align-items: center;
@@ -235,38 +213,92 @@ input[type="search"]:focus {
 
 .clear-btn.visible { display: flex; }
 
-select#reg {
-  flex: 0 1 200px;
-  font: 500 0.95rem var(--sans);
-  padding: 14px 16px;
-  border: 2px solid var(--border);
-  border-radius: 14px;
-  background: #fbfcfd;
-  color: var(--ink);
+/* Popular Tags (like image mockup) */
+.popular-section {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
-/* Alifbo paneli */
+.popular-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.tag-btn {
+  font: 600 0.84rem var(--sans);
+  padding: 5px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.tag-btn:hover {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+  transform: translateY(-1px);
+}
+
+/* POS Filter Chips */
+.pos-bar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.pos-chip {
+  font: 600 0.8rem var(--sans);
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pos-chip:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.pos-chip.active {
+  background: var(--teal);
+  color: #fff;
+  border-color: var(--teal);
+}
+
+/* Alphabet Bar */
 .alpha-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
-  margin-top: 16px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
+  gap: 4px;
+  margin-top: 12px;
   justify-content: center;
 }
 
 .alpha-bar button {
-  min-width: 31px;
-  height: 31px;
+  min-width: 29px;
+  height: 29px;
   padding: 0 6px;
   border: 1px solid var(--border);
   background: #fff;
   color: var(--navy);
-  border-radius: 8px;
-  font: 600 0.82rem var(--sans);
+  border-radius: 7px;
+  font: 600 0.78rem var(--sans);
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all 0.14s ease;
 }
 
 .alpha-bar button:hover {
@@ -280,44 +312,29 @@ select#reg {
   border-color: var(--navy);
 }
 
-/* Statistika va holat */
+/* Status Bar */
 .status-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 16px;
-  font-size: 0.9rem;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 0.86rem;
   color: var(--muted);
 }
 
-.stats-pills {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.stat-pill {
-  background: var(--teal-soft);
+.hint-text {
   color: var(--teal);
   font-weight: 600;
-  padding: 4px 11px;
-  border-radius: 999px;
-  font-size: 0.82rem;
 }
 
-.stat-pill.gold {
-  background: var(--gold-light);
-  color: #8c6218;
-}
-
-/* Fayl yuklash (zaxira) oynasi */
+/* File Picker Fallback */
 #picker {
   display: none;
-  margin-top: 18px;
+  margin-top: 16px;
   padding: 20px;
-  background: #fffaf0;
+  background: var(--gold-soft);
   border: 2px dashed var(--gold);
   border-radius: 16px;
   text-align: center;
@@ -336,110 +353,380 @@ select#reg {
   border-radius: 10px;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s;
 }
 
 .file-label:hover { background: var(--teal); }
 #file { display: none; }
 
-/* Natijalar ro'yxati */
+/* Word Cards Grid */
 #results {
-  margin-top: 24px;
+  margin-top: 22px;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(390px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
   gap: 14px;
 }
 
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 5px solid var(--teal);
-  border-radius: 14px;
+  border-radius: 16px;
   padding: 18px 20px;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  position: relative;
 }
 
 .card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   box-shadow: var(--shadow-md);
+  border-color: var(--teal);
 }
 
-.card.none {
-  border-left-color: var(--gold);
-  background: #fffdf9;
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
 }
 
-.pair {
+.card-word {
+  font: 700 1.35rem/1.25 var(--sans);
+  color: var(--ink);
+}
+
+.card-pos {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: #f1f5f9;
+  padding: 2px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.card-trans {
+  margin-top: 8px;
+  font-size: 0.96rem;
+  color: var(--teal-dark);
+  font-weight: 600;
+}
+
+.card-foot {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px dashed #e6ebf1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.affix-dots {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.dot-badge {
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.open-link {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+/* DETAIL MODAL (Inspired directly by the uploaded design) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 23, 44, 0.58);
+  backdrop-filter: blur(4px);
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.modal-backdrop.open {
+  display: flex;
+  animation: fadeIn 0.18s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.detail-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 540px;
+  border-radius: 26px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  animation: slideUp 0.22s ease;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(16px) scale(0.98); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.modal-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 22px;
+  background: #fafaf8;
+  border-bottom: 1px solid #eceef2;
+}
+
+.modal-subtitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--ink);
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font: 600 0.82rem var(--sans);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.15s ease;
+}
+
+.icon-btn:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.modal-body {
+  padding: 24px 26px 26px;
+  overflow-y: auto;
+}
+
+/* Main Word Card inside Modal (Exact clean card style from mockup) */
+.word-hero-card {
+  background: #ffffff;
+  border: 1px solid #e6e8ec;
+  border-radius: 20px;
+  padding: 22px 24px;
+  box-shadow: 0 6px 20px rgba(15, 37, 68, 0.05);
+}
+
+.detail-title {
+  margin: 0;
+  font: 700 1.75rem/1.2 var(--sans);
+  color: #111827;
   display: flex;
   align-items: baseline;
   gap: 10px;
   flex-wrap: wrap;
 }
 
-.pair .a {
-  font: 700 1.45rem/1.2 var(--serif);
-  color: var(--navy);
+.detail-pos {
+  font: 500 1.05rem var(--sans);
+  color: #6b7280;
 }
 
-.pair .arrow {
-  color: var(--gold);
-  font-weight: 700;
-  font-size: 1.1rem;
+.detail-block {
+  margin-top: 16px;
 }
 
-.pair .b {
-  font: 700 1.45rem/1.2 var(--serif);
-  color: var(--teal);
-}
-
-.pair .b.none {
-  font: italic 500 0.98rem var(--sans);
-  color: var(--muted);
-}
-
-.chips {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-  margin-top: 10px;
-}
-
-.chip {
-  font-size: 0.78rem;
+.detail-label {
+  font-size: 0.84rem;
   font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: var(--teal-soft);
-  color: var(--teal);
+  color: #6b7280;
+  margin-bottom: 3px;
 }
 
-.chip.same {
-  background: #eef2f6;
-  color: #475569;
+.detail-value {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1f2937;
 }
 
-.chip.reg {
-  background: var(--gold-light);
-  color: #8c6218;
+.detail-value.literary {
+  color: var(--teal-dark);
+  font-size: 1.15rem;
 }
 
-.note {
-  margin: 10px 0 0;
-  font-size: 0.92rem;
+.detail-meta-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.meta-pill {
+  background: #f3f6f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 0.84rem;
   color: var(--ink);
 }
 
-.ex {
-  margin: 10px 0 0;
-  padding-left: 10px;
-  border-left: 3px solid var(--gold);
+.meta-pill strong {
+  color: var(--navy);
+}
+
+/* Morphological Affixes Comparison Section */
+.morph-section {
+  margin-top: 20px;
+}
+
+.morph-heading {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.morph-card {
+  background: #f9fbfc;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  padding: 13px 15px;
+  margin-bottom: 10px;
+}
+
+.morph-cat-title {
+  font-size: 0.82rem;
+  font-weight: 700;
   color: var(--muted);
-  font-style: italic;
-  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 8px;
+}
+
+.morph-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.morph-col {
+  background: #ffffff;
+  border: 1px solid #e6ebf1;
+  border-radius: 10px;
+  padding: 9px 11px;
+}
+
+.morph-col-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+
+.morph-col.sheva .morph-col-label { color: var(--teal); }
+.morph-col.adabiy .morph-col-label { color: var(--navy); }
+
+.affix-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.affix-pill {
+  font-size: 0.83rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 7px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.14s ease;
+}
+
+.morph-col.sheva .affix-pill {
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+}
+
+.morph-col.sheva .affix-pill:hover,
+.morph-col.sheva .affix-pill.selected {
+  background: var(--teal);
+  color: #fff;
+}
+
+.morph-col.adabiy .affix-pill {
+  background: #eef2f7;
+  color: var(--navy);
+}
+
+.morph-col.adabiy .affix-pill:hover,
+.morph-col.adabiy .affix-pill.selected {
+  background: var(--navy);
+  color: #fff;
+}
+
+/* Interactive Live Example Box */
+.live-example-box {
+  margin-top: 14px;
+  background: var(--gold-soft);
+  border: 1px solid rgba(201, 150, 59, 0.35);
+  border-radius: 14px;
+  padding: 13px 16px;
+}
+
+.live-example-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #8c6218;
+  margin-bottom: 4px;
+}
+
+.live-example-text {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.live-example-text span {
+  color: var(--teal-dark);
+}
+
+.modal-footer {
+  padding: 12px 22px;
+  background: #fafaf8;
+  border-top: 1px solid #eceef2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .empty-state {
@@ -448,7 +735,7 @@ select#reg {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 16px;
-  padding: 36px 20px;
+  padding: 38px 20px;
   color: var(--muted);
 }
 
@@ -456,24 +743,27 @@ select#reg {
   grid-column: 1 / -1;
   text-align: center;
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   padding: 10px;
 }
 
 footer {
   text-align: center;
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   padding: 20px 16px 40px;
   border-top: 1px solid var(--border);
-  max-width: 920px;
+  max-width: 960px;
   margin: 0 auto;
 }
 
-@media (max-width: 640px) {
-  .hero { padding: 36px 16px 115px; }
-  .search-panel { padding: 20px 16px; border-radius: 18px; }
+@media (max-width: 600px) {
+  .hero { padding: 34px 16px 110px; }
+  .search-panel { padding: 18px 14px; border-radius: 20px; }
   #results { grid-template-columns: 1fr; }
+  .morph-compare { grid-template-columns: 1fr; }
+  .detail-modal { border-radius: 22px; }
+  .modal-body { padding: 18px; }
 }
 </style>
 </head>
@@ -481,50 +771,47 @@ footer {
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="badge">✦ Filologik tadqiqot bazasi</div>
+    <div class="badge">✦ Morfologik va leksik tahlil bazasi</div>
     <h1 id="title">Xorazm shevasi lugʻati</h1>
-    <p>Xorazm shevasiga xos soʻzlarni adabiy tildagi muqobili bilan yoki adabiy soʻzlarning shevadagi koʻrinishini tezkor qidiring.</p>
+    <p>Soʻz ustiga bosing — uning adabiy muqobili, soʻz turkumi hamda sheva va adabiy tildagi qoʻshimchalar tizimi batafsil ochiladi.</p>
   </div>
 </header>
 <div class="gold-divider" aria-hidden="true"></div>
 
 <main>
   <section class="search-panel" aria-label="Qidiruv paneli">
-    <div class="controls-top">
-      <div class="dir-switch" role="group" aria-label="Tarjima yoʻnalishi">
+    <div class="top-bar">
+      <div class="dir-switch" role="group" aria-label="Qidiruv yoʻnalishi">
         <button type="button" id="d2l" aria-pressed="true">Shevadan → Adabiyga</button>
         <button type="button" id="l2d" aria-pressed="false">Adabiydan → Shevaga</button>
       </div>
-
-      <label class="filter-toggle" title="Xorazm shevasida muqobili yo'q so'zlarni yashirish">
-        <input type="checkbox" id="onlyHasDialect">
-        <span>Faqat sheva muqobili borlar</span>
-      </label>
+      <span class="db-badge" id="dbBadge">.XLSX baza yuklanmoqda…</span>
     </div>
 
-    <div class="search-box">
-      <div class="input-wrap">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <input type="search" id="q" placeholder="Sheva soʻzini yozing (masalan: dการใช้งาน, go'k, zulpiya...)" autocomplete="off" aria-label="Qidiruv soʻzi">
-        <button type="button" class="clear-btn" id="clearQ" title="Tozalash" aria-label="Qidiruvni tozalash">&times;</button>
-      </div>
-      <select id="reg" aria-label="Hudud" hidden></select>
+    <div class="input-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input type="search" id="q" placeholder="Lugʻatdan soʻz qidirish (masalan: Gal, Olmo, Goʻmma, Abjoʻsh...)" autocomplete="off">
+      <button type="button" class="clear-btn" id="clearQ" title="Tozalash">&times;</button>
     </div>
 
-    <div class="alpha-bar" id="alphaBar" aria-label="Alifbo boʻyicha saralash"></div>
+    <div class="popular-section" id="popularTags" aria-label="Tanlangan soʻzlar"></div>
+
+    <div class="pos-bar" id="posBar" aria-label="Soʻz turkumlari"></div>
+
+    <div class="alpha-bar" id="alphaBar" aria-label="Alifbo"></div>
 
     <div class="status-bar">
-      <span id="status">Lugʻat bazasi yuklanmoqda…</span>
-      <div class="stats-pills" id="statsPills"></div>
+      <span id="status">Maʼlumotlar yuklanmoqda…</span>
+      <span class="hint-text">💡 Batafsil maʼlumot uchun istalgan soʻz kartasini bosing</span>
     </div>
 
     <div id="picker">
-      <strong>“words.xlsx” faylini avtomatik ochib boʻlmadi.</strong><br>
-      <small>Agar saytni toʻgʻridan-toʻgʻri papkadan (<code>file://</code>) ochgan boʻlsangiz, brauzer xavfsizlik sababli faylni bloklaydi. Faylni quyidagi tugma orqali tanlang yoki shu oynaga tashlang:</small><br>
-      <label class="file-label" for="file">📂 words.xlsx faylini tanlash</label>
+      <strong>“sozlar-qoshimchalar_bilan.xlsx” faylini avtomatik ochib boʻlmadi.</strong><br>
+      <small>Agar sahifani toʻgʻridan-toʻgʻri papkadan (<code>file://</code>) ochgan boʻlsangiz, faylni quyidagi tugma orqali tanlang yoki shu oynaga sudrab tashlang:</small><br>
+      <label class="file-label" for="file">📂 Excel faylni tanlash</label>
       <input type="file" id="file" accept=".xlsx,.xls,.csv">
     </div>
   </section>
@@ -532,9 +819,29 @@ footer {
   <div id="results" aria-live="polite"></div>
 </main>
 
+<!-- Batafsil ma'lumot oynasi (Modal) -->
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalWordTitle">
+  <div class="detail-modal">
+    <div class="modal-top-bar">
+      <span class="modal-subtitle">Lugʻat va Morfologik Izoh</span>
+      <div class="modal-actions">
+        <button type="button" class="icon-btn" id="copyBtn" title="Nusxalash">📋 Nusxalash</button>
+        <button type="button" class="icon-btn" id="closeModalBtn" title="Yopish (Esc)">✕ Yopish</button>
+      </div>
+    </div>
+
+    <div class="modal-body" id="modalBody"></div>
+
+    <div class="modal-footer">
+      <button type="button" class="icon-btn" id="prevWordBtn">← Oldingi soʻz</button>
+      <span id="modalCounter" style="font-size:0.82rem;color:var(--muted);font-weight:600;"></span>
+      <button type="button" class="icon-btn" id="nextWordBtn">Keyingi soʻz →</button>
+    </div>
+  </div>
+</div>
+
 <footer id="foot"></footer>
 
-<!-- Kutubxonani asosiy papkadan, vendor papkasidan yoki CDN orqali yuklash -->
 <script src="xlsx.full.min.js"></script>
 <script>
 if (typeof XLSX === 'undefined') {
@@ -548,30 +855,41 @@ if (typeof XLSX === 'undefined') {
 </script>
 
 <script>
-/* ===== SOZLAMALAR ===== */
+/* ===== ASOSIY SOZLAMALAR ===== */
 const CFG = {
-  file: 'words.xlsx',
+  file: 'sozlar-qoshimchalar_bilan.xlsx',
   title: 'Xorazm shevasi lugʻati',
-  author: 'Muallif F.I.Sh.',
-  maxResults: 120,
-  hasHeader: false, // 1-qatorda ma'lumot bo'lgani uchun false
-  // A=0 (Adabiy), B=1 (Sheva)
-  columns: { lit: 0, dia: 1, pos: null, reg: null, note: null, ex: null }
+  author: 'Xoʻjaniyozov Fayzulla',
+  maxResults: 120
 };
-const NONE_RE = /muqobili\s*yo'?q/i;
-/* ====================== */
+
+const POS_MAP = {
+  NOUN:  { uz: 'ot',         label: 'Ot' },
+  ADJ:   { uz: 'sifat',      label: 'Sifat' },
+  VERB:  { uz: 'feʼl',       label: 'Feʼl' },
+  PRON:  { uz: 'olmosh',     label: 'Olmosh' },
+  PROPN: { uz: 'atoqli ot',  label: 'Atoqli ot' },
+  NUM:   { uz: 'son',        label: 'Son' },
+  ADV:   { uz: 'ravish',     label: 'Ravish' },
+  MOD:   { uz: 'modal soʻz', label: 'Modal soʻz' }
+};
+
+const POPULAR_WORDS = ['Gal', 'Olmo', 'Goʻmma', 'Abjoʻsh', 'Bera gal', 'Dog‘uli', 'Saksan', 'Zoʻra'];
+
+const ALPHABET = [
+  'Barchasi', 'A', 'B', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L',
+  'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'X', 'Y', 'Z', 'O‘', 'G‘', 'Sh', 'Ch'
+];
+/* ============================= */
 
 const $ = id => document.getElementById(id);
 
-// O'zbekcha apostrof va belgilarni yagona ko'rinishga keltirish
 const fold = s => String(s ?? '')
   .toLowerCase()
   .replace(/[ʻʼ'’‘`´]/g, "'")
-  .replace(/o'/g, "o'")
-  .replace(/g'/g, "g'")
   .replace(/ı/g, 'i')
   .normalize('NFD')
-  .replace(/[\u0300-\u036f]/g, '')
+  .replace(/[̀-ͯ]/g, '')
   .replace(/\s+/g, ' ')
   .trim();
 
@@ -579,14 +897,22 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'
 }[c]));
 
-const ALPHABET = [
-  'Barchasi', 'A', 'B', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L',
-  'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'X', 'Y', 'Z', 'O‘', 'G‘', 'Sh', 'Ch'
-];
+const cleanCell = v => {
+  const s = String(v ?? '').trim();
+  return (s === '' || s.toLowerCase() === 'nan' || s.toLowerCase() === 'none') ? '' : s;
+};
 
 let DATA = [];
+let CURRENT_LIST = [];
+let ACTIVE_INDEX = -1;
 let dir = 'd2l';
+let selectedPos = '';
 let selectedLetter = '';
+
+function getPosInfo(code) {
+  const key = String(code ?? '').trim().toUpperCase();
+  return POS_MAP[key] || { uz: key.toLowerCase() || 'soʻz', label: key || 'Boshqa' };
+}
 
 function buildAlphabet() {
   const bar = $('alphaBar');
@@ -604,54 +930,86 @@ function buildAlphabet() {
   });
 }
 
-function loadWorkbook(wb) {
-  DATA = [];
-  // Faqat ichida haqiqiy ma'lumoti bor varaqlarni ajratib olish (bo'sh Лист2, Лист3 larni e'tiborsiz qoldirish)
-  const nonEmptySheets = wb.SheetNames.filter(name => {
-    const rows = XLSX.utils.sheet_to_json(wb.Sheets[name], { header: 1, defval: '' });
-    return rows.some(r => r.some(cell => String(cell ?? '').trim() !== ''));
+function buildPopularTags() {
+  const container = $('popularTags');
+  const available = POPULAR_WORDS.filter(w =>
+    DATA.some(item => fold(item.sheva) === fold(w))
+  );
+  const tagsToShow = available.length ? available : DATA.slice(0, 6).map(x => x.sheva);
+
+  container.innerHTML = `<span class="popular-label">Tanlangan soʻzlar:</span>` +
+    tagsToShow.map(word => `<button type="button" class="tag-btn" data-word="${esc(word)}">${esc(word)}</button>`).join('');
+
+  container.addEventListener('click', e => {
+    const btn = e.target.closest('.tag-btn');
+    if (!btn) return;
+    const targetWord = btn.dataset.word;
+    const idx = DATA.findIndex(item => fold(item.sheva) === fold(targetWord));
+    if (idx !== -1) {
+      CURRENT_LIST = DATA;
+      openDetailModal(idx);
+    }
+  });
+}
+
+function buildPosBar() {
+  const counts = {};
+  DATA.forEach(item => {
+    const k = item.posCode;
+    counts[k] = (counts[k] || 0) + 1;
   });
 
-  const multi = nonEmptySheets.length > 1;
+  const bar = $('posBar');
+  const keys = Object.keys(POS_MAP).filter(k => counts[k] > 0);
+  bar.innerHTML = `<button type="button" class="pos-chip active" data-pos="">Barchasi (${DATA.length})</button>` +
+    keys.map(k => `<button type="button" class="pos-chip" data-pos="${k}">${POS_MAP[k].label} (${counts[k]})</button>`).join('');
 
-  nonEmptySheets.forEach(name => {
-    const rows = XLSX.utils.sheet_to_json(wb.Sheets[name], { header: 1, defval: '' });
-    const m = CFG.columns;
-    rows.slice(CFG.hasHeader ? 1 : 0).forEach(r => {
-      const lit = String(r[m.lit] ?? '').trim();
-      const dia = String(r[m.dia] ?? '').trim();
-      if (!lit && !dia) return;
+  bar.addEventListener('click', e => {
+    const btn = e.target.closest('.pos-chip');
+    if (!btn) return;
+    selectedPos = btn.dataset.pos;
+    bar.querySelectorAll('.pos-chip').forEach(b => b.classList.toggle('active', b === btn));
+    render();
+  });
+}
 
-      const isNone = NONE_RE.test(fold(dia));
-      const isSame = !isNone && fold(dia) === fold(lit);
+function loadWorkbook(wb) {
+  DATA = [];
+  const firstSheet = wb.SheetNames[0];
+  const rows = XLSX.utils.sheet_to_json(wb.Sheets[firstSheet], { header: 1, defval: '' });
 
-      DATA.push({
-        lit,
-        dia,
-        pos: m.pos != null ? String(r[m.pos] ?? '').trim() : '',
-        reg: m.reg != null ? String(r[m.reg] ?? '').trim() : (multi ? name : ''),
-        note: m.note != null ? String(r[m.note] ?? '').trim() : '',
-        ex: m.ex != null ? String(r[m.ex] ?? '').trim() : '',
-        none: isNone,
-        same: isSame
-      });
+  // 0-qator sarlavha ("so`z sheva", "so`z adabiy", ...) ekanligini tekshiramiz
+  const startRow = (rows.length && fold(rows[0][0]).includes('sheva')) ? 1 : 0;
+
+  rows.slice(startRow).forEach((r, idx) => {
+    const sheva = cleanCell(r[0]);
+    const adabiy = cleanCell(r[1]);
+    if (!sheva && !adabiy) return;
+
+    const posCode = cleanCell(r[2]).toUpperCase();
+    DATA.push({
+      id: idx,
+      sheva,
+      adabiy,
+      posCode,
+      posInfo: getPosInfo(posCode),
+      koplikSheva: cleanCell(r[3]),
+      koplikAdabiy: cleanCell(r[4]),
+      kelishikSheva: cleanCell(r[5]),
+      kelishikAdabiy: cleanCell(r[6]),
+      zamonSheva: cleanCell(r[7]),
+      zamonAdabiy: cleanCell(r[8]),
+      shaxsSheva: cleanCell(r[9]),
+      shaxsAdabiy: cleanCell(r[10]),
+      egalikSheva: cleanCell(r[11]),
+      egalikAdabiy: cleanCell(r[12])
     });
   });
 
-  const regs = [...new Set(DATA.map(e => e.reg).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'uz'));
-  const sel = $('reg');
-  sel.innerHTML = '<option value="">Barcha hududlar</option>' + regs.map(r => `<option>${esc(r)}</option>`).join('');
-  sel.hidden = regs.length < 2;
-
-  const withDia = DATA.filter(e => !e.none).length;
-  const withoutDia = DATA.length - withDia;
-
-  $('status').textContent = `Jami ${DATA.length.toLocaleString('uz-UZ')} ta lugʻat maqolasi yuklandi.`;
-  $('statsPills').innerHTML = `
-    <span class="stat-pill">Sheva shakli bor: ${withDia.toLocaleString('uz-UZ')} ta</span>
-    <span class="stat-pill gold">Muqobili yoʻq: ${withoutDia.toLocaleString('uz-UZ')} ta</span>
-  `;
+  $('dbBadge').textContent = `${DATA.length.toLocaleString('uz-UZ')} ta soʻz (.XLSX)`;
   $('picker').classList.remove('on');
+  buildPopularTags();
+  buildPosBar();
   render();
 }
 
@@ -659,56 +1017,63 @@ function matchesLetter(word, letter) {
   if (!letter) return true;
   const w = fold(word);
   const l = fold(letter);
-  if (l === 'o' || l === 'g') {
-    // Oddiy O/G tanlanganda O'/G' bilan boshlanuvchilarni ajratish
-    return w.startsWith(l) && !w.startsWith(l + "'");
-  }
+  if (l === 'o' || l === 'g') return w.startsWith(l) && !w.startsWith(l + "'");
   if (l === 's') return w.startsWith('s') && !w.startsWith('sh');
   if (l === 'c') return w.startsWith('c') && !w.startsWith('ch');
   return w.startsWith(l);
 }
 
+function getAffixSummary(item) {
+  const tags = [];
+  if (item.kelishikSheva || item.kelishikAdabiy) tags.push('Kelishik');
+  if (item.egalikSheva || item.egalikAdabiy) tags.push('Egalik');
+  if (item.zamonSheva || item.zamonAdabiy) tags.push('Zamon');
+  if (item.shaxsSheva || item.shaxsAdabiy) tags.push('Shaxs-son');
+  return tags;
+}
+
 function render() {
   const rawQ = $('q').value;
   $('clearQ').classList.toggle('visible', rawQ.length > 0);
-
   const q = fold(rawQ);
-  const reg = $('reg').value;
-  const hideNone = $('onlyHasDialect').checked;
 
-  const from = dir === 'd2l' ? 'dia' : 'lit';
-  const to = dir === 'd2l' ? 'lit' : 'dia';
+  const fromKey = dir === 'd2l' ? 'sheva' : 'adabiy';
+  const toKey = dir === 'd2l' ? 'adabiy' : 'sheva';
 
-  let list = DATA.filter(e => {
-    if (reg && e.reg !== reg) return false;
-    if (!e[from] || !e[to]) return false;
-    if (dir === 'd2l' && e.none) return false;
-    if (hideNone && e.none) return false;
-    if (selectedLetter && !matchesLetter(e[from], selectedLetter)) return false;
+  let list = DATA.filter(item => {
+    if (selectedPos && item.posCode !== selectedPos) return false;
+    if (selectedLetter && !matchesLetter(item[fromKey], selectedLetter)) return false;
     return true;
   });
 
   if (q) {
-    list = list.map(e => {
-      const parts = e[from].split(/[,;./]/).map(fold).filter(Boolean);
+    list = list.map(item => {
+      const primary = fold(item[fromKey]);
+      const secondary = fold(item[toKey]);
       let score = 9;
-      for (const p of parts) {
-        if (p === q) score = Math.min(score, 0);
-        else if (p.startsWith(q)) score = Math.min(score, 1);
-        else if (p.split(' ').some(w => w.startsWith(q))) score = Math.min(score, 2);
-        else if (p.includes(q)) score = Math.min(score, 3);
-      }
-      return { e, score };
+      if (primary === q) score = 0;
+      else if (primary.startsWith(q)) score = 1;
+      else if (primary.split(' ').some(w => w.startsWith(q))) score = 2;
+      else if (primary.includes(q)) score = 3;
+      else if (secondary === q) score = 4;
+      else if (secondary.startsWith(q)) score = 5;
+      else if (secondary.includes(q)) score = 6;
+      return { item, score };
     })
     .filter(x => x.score < 9)
-    .sort((a, b) => a.score - b.score || a.e[from].localeCompare(b.e[from], 'uz'))
-    .map(x => x.e);
+    .sort((a, b) => a.score - b.score || a.item[fromKey].localeCompare(b.item[fromKey], 'uz'))
+    .map(x => x.item);
   } else {
-    list.sort((a, b) => a[from].localeCompare(b[from], 'uz'));
+    list.sort((a, b) => a[fromKey].localeCompare(b[fromKey], 'uz'));
   }
 
+  CURRENT_LIST = list;
   const total = list.length;
   const shown = list.slice(0, CFG.maxResults);
+
+  $('status').textContent = total
+    ? `Topildi: ${total.toLocaleString('uz-UZ')} ta soʻz`
+    : 'Mos soʻz topilmadi';
 
   if (!DATA.length) {
     $('results').innerHTML = '';
@@ -719,58 +1084,226 @@ function render() {
     $('results').innerHTML = `
       <div class="empty-state">
         <strong>Hech narsa topilmadi</strong><br>
-        Soʻz imlosini tekshirib koʻring, alifbo filtrini tozalang yoki tarjima yoʻnalishini almashtiring.
+        Soʻz imlosini tekshiring yoki filtrlarni tozalang.
       </div>`;
     return;
   }
 
-  $('results').innerHTML = shown.map(e => `
-    <article class="card${e.none ? ' none' : ''}">
-      <div>
-        <div class="pair">
-          <span class="a">${esc(e[from])}</span>
-          <span class="arrow" aria-hidden="true">→</span>
-          <span class="b${e.none ? ' none' : ''}">${esc(e[to])}</span>
+  $('results').innerHTML = shown.map((item, index) => {
+    const affixTags = getAffixSummary(item);
+    return `
+      <article class="card" tabindex="0" role="button" data-idx="${index}" aria-label="${esc(item.sheva)} — batafsil koʻrish">
+        <div>
+          <div class="card-head">
+            <span class="card-word">${esc(item[fromKey])}</span>
+            <span class="card-pos">(${esc(item.posInfo.uz)})</span>
+          </div>
+          <div class="card-trans">→ ${esc(item[toKey])}</div>
         </div>
-        ${(e.pos || e.reg || e.same) ? `
-          <div class="chips">
-            ${e.same ? '<span class="chip same">Adabiy til bilan bir xil</span>' : ''}
-            ${e.pos ? `<span class="chip">${esc(e.pos)}</span>` : ''}
-            ${e.reg ? `<span class="chip reg">${esc(e.reg)}</span>` : ''}
-          </div>` : ''}
-        ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}
-      </div>
-      ${e.ex ? `<p class="ex">${esc(e.ex)}</p>` : ''}
-    </article>
-  `).join('') + (total > shown.length
+        <div class="card-foot">
+          <div class="affix-dots">
+            ${affixTags.length
+              ? affixTags.map(t => `<span class="dot-badge">${t}</span>`).join('')
+              : `<span>${esc(item.koplikSheva || 'birlik')}</span>`}
+          </div>
+          <span class="open-link">Batafsil →</span>
+        </div>
+      </article>
+    `;
+  }).join('') + (total > shown.length
     ? `<p class="more-note">Topilgan ${total.toLocaleString('uz-UZ')} ta natijadan dastlabki ${shown.length} tasi koʻrsatilmoqda. Aniqroq topish uchun qidiruvga yozing.</p>`
     : '');
 }
+
+/* Split comma-separated affixes cleanly */
+function splitAffixes(str) {
+  return String(str ?? '')
+    .split(',')
+    .map(s => s.trim())
+    .filter(s => s && s !== 'ko`plik');
+}
+
+function renderMorphBlock(title, shevaStr, adabiyStr, wordSheva, wordAdabiy) {
+  if (!shevaStr && !adabiyStr) return '';
+  const shList = splitAffixes(shevaStr);
+  const adList = splitAffixes(adabiyStr);
+
+  return `
+    <div class="morph-card">
+      <div class="morph-cat-title">${esc(title)}</div>
+      <div class="morph-compare">
+        <div class="morph-col sheva">
+          <div class="morph-col-label">Xorazm shevasida:</div>
+          <div class="affix-pills">
+            ${shList.length
+              ? shList.map(af => `<button type="button" class="affix-pill" data-base="${esc(wordSheva)}" data-affix="${esc(af)}" data-lang="Sheva">-${esc(af)}</button>`).join('')
+              : `<span style="font-size:0.82rem;color:var(--muted);">—</span>`}
+          </div>
+        </div>
+        <div class="morph-col adabiy">
+          <div class="morph-col-label">Adabiy tilda:</div>
+          <div class="affix-pills">
+            ${adList.length
+              ? adList.map(af => `<button type="button" class="affix-pill" data-base="${esc(wordAdabiy)}" data-affix="${esc(af)}" data-lang="Adabiy">-${esc(af)}</button>`).join('')
+              : `<span style="font-size:0.82rem;color:var(--muted);">—</span>`}
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function openDetailModal(index) {
+  if (index < 0 || index >= CURRENT_LIST.length) return;
+  ACTIVE_INDEX = index;
+  const item = CURRENT_LIST[index];
+
+  const hasMorph = item.kelishikSheva || item.kelishikAdabiy ||
+                   item.egalikSheva || item.egalikAdabiy ||
+                   item.zamonSheva || item.zamonAdabiy ||
+                   item.shaxsSheva || item.shaxsAdabiy;
+
+  // Dastlabki jonli misol (birinchi mavjud qo'shimcha asosida)
+  let initialExample = `${item.sheva} → ${item.adabiy}`;
+  const firstShKel = splitAffixes(item.kelishikSheva)[0];
+  const firstAdKel = splitAffixes(item.kelishikAdabiy)[0];
+  const firstShZam = splitAffixes(item.zamonSheva)[0];
+  const firstAdZam = splitAffixes(item.zamonAdabiy)[0];
+
+  if (firstShKel && firstAdKel) {
+    initialExample = `${item.sheva} + -${firstShKel} = <span>${item.sheva}${firstShKel}</span> &nbsp;→&nbsp; ${item.adabiy} + -${firstAdKel} = <span>${item.adabiy}${firstAdKel}</span>`;
+  } else if (firstShZam && firstAdZam) {
+    initialExample = `${item.sheva} + -${firstShZam} = <span>${item.sheva}${firstShZam}</span> &nbsp;→&nbsp; ${item.adabiy} + -${firstAdZam} = <span>${item.adabiy}${firstAdZam}</span>`;
+  }
+
+  $('modalBody').innerHTML = `
+    <div class="word-hero-card">
+      <h2 class="detail-title" id="modalWordTitle">
+        ${esc(item.sheva)} <span class="detail-pos">(${esc(item.posInfo.uz)})</span>
+      </h2>
+
+      <div class="detail-block">
+        <div class="detail-label">Adabiy tarjimasi:</div>
+        <div class="detail-value literary">${esc(item.adabiy)}</div>
+      </div>
+
+      <div class="detail-block">
+        <div class="detail-label">Grammatik koʻrsatkichlar:</div>
+        <div class="detail-meta-row">
+          <div class="meta-pill">Turkumi: <strong>${esc(item.posInfo.label)} (${esc(item.posCode)})</strong></div>
+          ${item.koplikSheva ? `<div class="meta-pill">Son (sheva): <strong>${esc(item.koplikSheva)}</strong></div>` : ''}
+          ${item.koplikAdabiy ? `<div class="meta-pill">Son (adabiy): <strong>${esc(item.koplikAdabiy)}</strong></div>` : ''}
+        </div>
+      </div>
+
+      <div class="live-example-box" id="liveExampleBox">
+        <div class="live-example-label">Qoʻshimcha qoʻshilish namunasi (istalgan qoʻshimchani bosing):</div>
+        <div class="live-example-text" id="liveExampleText">${initialExample}</div>
+      </div>
+    </div>
+
+    ${hasMorph ? `
+      <div class="morph-section">
+        <div class="morph-heading">
+          <span>Qoʻshimchalar tizimi (Sheva ↔ Adabiy qiyosiy tahlili)</span>
+        </div>
+        ${renderMorphBlock('Kelishik qoʻshimchalari', item.kelishikSheva, item.kelishikAdabiy, item.sheva, item.adabiy)}
+        ${renderMorphBlock('Egalik qoʻshimchalari', item.egalikSheva, item.egalikAdabiy, item.sheva, item.adabiy)}
+        ${renderMorphBlock('Zamon qoʻshimchalari', item.zamonSheva, item.zamonAdabiy, item.sheva, item.adabiy)}
+        ${renderMorphBlock('Shaxs-son qoʻshimchalari', item.shaxsSheva, item.shaxsAdabiy, item.sheva, item.adabiy)}
+      </div>
+    ` : ''}
+  `;
+
+  $('modalCounter').textContent = `${index + 1} / ${CURRENT_LIST.length}`;
+  $('prevWordBtn').disabled = index <= 0;
+  $('nextWordBtn').disabled = index >= CURRENT_LIST.length - 1;
+  $('modalBackdrop').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeDetailModal() {
+  $('modalBackdrop').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* Modal ichidagi qo'shimcha tugmalarini bosganda jonli birikishni ko'rsatish */
+$('modalBody').addEventListener('click', e => {
+  const pill = e.target.closest('.affix-pill');
+  if (!pill) return;
+
+  $('modalBody').querySelectorAll('.affix-pill').forEach(p => p.classList.remove('selected'));
+  pill.classList.add('selected');
+
+  const base = pill.dataset.base;
+  const affix = pill.dataset.affix;
+  const lang = pill.dataset.lang;
+  $('liveExampleText').innerHTML = `${esc(lang)} shakli: ${esc(base)} + -${esc(affix)} → <span>${esc(base)}${esc(affix)}</span>`;
+});
+
+/* Kartani bosganda modalni ochish */
+$('results').addEventListener('click', e => {
+  const card = e.target.closest('.card');
+  if (!card) return;
+  openDetailModal(Number(card.dataset.idx));
+});
+
+$('results').addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    const card = e.target.closest('.card');
+    if (card) {
+      e.preventDefault();
+      openDetailModal(Number(card.dataset.idx));
+    }
+  }
+});
+
+$('closeModalBtn').addEventListener('click', closeDetailModal);
+$('modalBackdrop').addEventListener('click', e => {
+  if (e.target === $('modalBackdrop')) closeDetailModal();
+});
+
+$('prevWordBtn').addEventListener('click', () => openDetailModal(ACTIVE_INDEX - 1));
+$('nextWordBtn').addEventListener('click', () => openDetailModal(ACTIVE_INDEX + 1));
+
+$('copyBtn').addEventListener('click', () => {
+  const item = CURRENT_LIST[ACTIVE_INDEX];
+  if (!item) return;
+  const text = `${item.sheva} (${item.posInfo.uz}) — Adabiy: ${item.adabiy}` +
+    (item.kelishikSheva ? ` | Kelishik (sheva): ${item.kelishikSheva}` : '') +
+    (item.egalikSheva ? ` | Egalik (sheva): ${item.egalikSheva}` : '');
+  navigator.clipboard?.writeText(text);
+  $('copyBtn').textContent = '✓ Nusxalandi';
+  setTimeout(() => { $('copyBtn').textContent = '📋 Nusxalash'; }, 1500);
+});
+
+document.addEventListener('keydown', e => {
+  if (!$('modalBackdrop').classList.contains('open')) return;
+  if (e.key === 'Escape') closeDetailModal();
+  if (e.key === 'ArrowLeft' && ACTIVE_INDEX > 0) openDetailModal(ACTIVE_INDEX - 1);
+  if (e.key === 'ArrowRight' && ACTIVE_INDEX < CURRENT_LIST.length - 1) openDetailModal(ACTIVE_INDEX + 1);
+});
 
 function setDir(d) {
   dir = d;
   $('d2l').setAttribute('aria-pressed', d === 'd2l');
   $('l2d').setAttribute('aria-pressed', d === 'l2d');
   $('q').placeholder = d === 'd2l'
-    ? 'Sheva soʻzini yozing (masalan: doyoʻv, zulpiya, goʻk...)'
-    : 'Adabiy soʻzni yozing (masalan: zabardast, zangori, choʻchqa...)';
+    ? 'Lugʻatdan sheva soʻzini qidirish (masalan: Gal, Olmo, Goʻmma...)'
+    : 'Adabiy soʻzni qidirish (masalan: Kel, Olma, Varaqi...)';
   render();
 }
 
-// Boshlang'ich sozlash
 document.title = CFG.title;
 $('title').textContent = CFG.title;
-$('foot').textContent = `Magistrlik dissertatsiyasi uchun tayyorlangan elektron lugʻat. Muallif: ${CFG.author}`;
+$('foot').textContent = `Magistrlik dissertatsiyasi uchun tayyorlangan morfologik elektron lugʻat. Muallif: ${CFG.author}`;
 buildAlphabet();
 
 $('q').addEventListener('input', render);
 $('clearQ').addEventListener('click', () => { $('q').value = ''; $('q').focus(); render(); });
-$('reg').addEventListener('change', render);
-$('onlyHasDialect').addEventListener('change', render);
 $('d2l').onclick = () => setDir('d2l');
 $('l2d').onclick = () => setDir('l2d');
 
-// Fayl tanlash orqali yuklash
 $('file').addEventListener('change', async ev => {
   const f = ev.target.files[0];
   if (f && typeof XLSX !== 'undefined') {
@@ -778,7 +1311,6 @@ $('file').addEventListener('change', async ev => {
   }
 });
 
-// Sahifaga Excel faylni sudrab tashlash (Drag & Drop) imkoniyati
 document.body.addEventListener('dragover', e => e.preventDefault());
 document.body.addEventListener('drop', async e => {
   e.preventDefault();
@@ -788,7 +1320,6 @@ document.body.addEventListener('drop', async e => {
   }
 });
 
-// Avtomatik yuklash
 window.addEventListener('DOMContentLoaded', () => {
   if (typeof XLSX === 'undefined') {
     $('status').textContent = 'Xatolik: xlsx.full.min.js kutubxonasi topilmadi.';
@@ -802,6 +1333,7 @@ window.addEventListener('DOMContentLoaded', () => {
     .then(buf => loadWorkbook(XLSX.read(buf, { type: 'array' })))
     .catch(() => {
       $('status').textContent = `“${CFG.file}” faylini avtomatik yuklab boʻlmadi.`;
+      $('dbBadge').textContent = 'Fayl tanlash kutilmoqda';
       $('picker').classList.add('on');
     });
 });
